@@ -1,0 +1,101 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Zevqanta Concept Dashboard by Prime Prospect B2B</title>
+<meta name="description" content="Original invented SaaS dashboard concept. Quiet chrome, one accent, believable data, table first.">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<div class="app">
+  <aside class="sidebar" aria-label="Primary">
+    <div class="brand"><span class="mark">Z</span><span>Zevqanta</span><span class="concept">Concept</span></div>
+    <nav>
+      <a class="active" href="#">Overview</a>
+      <a href="#">Pipeline</a>
+      <a href="#">Accounts</a>
+      <a href="#">Signals</a>
+      <a href="#">Reports</a>
+      <a href="#">Settings</a>
+    </nav>
+    <div class="side-note">
+      <p>Workspace</p>
+      <strong>North America GTM</strong>
+      <span>USA, UK, Canada</span>
+    </div>
+  </aside>
+
+  <main>
+    <header class="topbar">
+      <div>
+        <p class="kicker">Revenue workspace</p>
+        <h1>Good evening, Ayesha</h1>
+      </div>
+      <button class="cmd" id="cmdBtn" type="button"><span>Search accounts, signals, reports</span><kbd>Ctrl K</kbd></button>
+      <div class="avatar" aria-label="Ayesha Khan">AK</div>
+    </header>
+
+    <section class="hero">
+      <div class="hero-copy">
+        <p class="kicker teal">Qualified pipeline</p>
+        <div class="hero-number"><span id="pipelineValue">$184,260</span></div>
+        <p class="hero-sub">37 accounts with a live buying signal in the last 14 days. 9 moved to qualified this week.</p>
+        <div class="hero-actions">
+          <button type="button" id="reviewBtn">Review top accounts</button>
+          <button type="button" class="ghost" id="exportBtn">Export CRM ready list</button>
+        </div>
+      </div>
+      <div class="chart-card" aria-label="Qualified pipeline trend">
+        <div class="chart-head"><span>Last 12 weeks</span><strong>+18.4%</strong></div>
+        <svg viewBox="0 0 520 180" role="img" aria-label="Pipeline rising from 132 thousand to 184 thousand dollars">
+          <defs><linearGradient id="fill" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#14c7ba" stop-opacity=".28"/><stop offset="1" stop-color="#14c7ba" stop-opacity="0"/></linearGradient></defs>
+          <path d="M8 148 L58 138 L108 142 L158 118 L208 124 L258 98 L308 104 L358 82 L408 88 L458 58 L512 42 L512 172 L8 172 Z" fill="url(#fill)"/>
+          <path id="trendLine" d="M8 148 L58 138 L108 142 L158 118 L208 124 L258 98 L308 104 L358 82 L408 88 L458 58 L512 42" fill="none" stroke="#14c7ba" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+          <circle cx="512" cy="42" r="5" fill="#07182e" stroke="#14c7ba" stroke-width="3"/>
+        </svg>
+        <div class="chart-foot"><span>Oct 6</span><span>Nov 17</span><span>Dec 26</span></div>
+      </div>
+    </section>
+
+    <section class="stats" aria-label="Key metrics">
+      <article><span>Verified contacts</span><strong>4,812</strong><small>96.2% deliverable</small></article>
+      <article><span>Reply rate</span><strong>7.8%</strong><small>Signal first outreach</small></article>
+      <article><span>Meetings booked</span><strong>23</strong><small>Last 30 days</small></article>
+      <article><span>Data freshness</span><strong>6 days</strong><small>Median account age</small></article>
+    </section>
+
+    <section class="panel">
+      <div class="panel-head">
+        <div><h2>Accounts to work first</h2><p>Ranked by signal strength, ICP fit and contact quality.</p></div>
+        <div class="filters" role="group" aria-label="Filter accounts">
+          <button type="button" class="chip active" data-filter="all">All</button>
+          <button type="button" class="chip" data-filter="funding">Funding</button>
+          <button type="button" class="chip" data-filter="hiring">Hiring</button>
+          <button type="button" class="chip" data-filter="tech">Tech change</button>
+        </div>
+      </div>
+      <div class="table-wrap">
+        <table>
+          <thead><tr><th>Account</th><th>Signal</th><th>Decision maker</th><th class="num">Fit</th><th class="num">Pipeline</th><th>Status</th></tr></thead>
+          <tbody id="rows"></tbody>
+        </table>
+      </div>
+      <p class="table-note" id="tableNote">Showing 6 of 37 signal accounts. Invented concept data only.</p>
+    </section>
+
+    <footer>Original concept dashboard by Prime Prospect B2B. Invented brand and data. Lets connect.</footer>
+  </main>
+</div>
+
+<div class="palette" id="palette" hidden>
+  <div class="palette-box" role="dialog" aria-modal="true" aria-label="Command palette">
+    <input id="paletteInput" type="text" placeholder="Type an account, signal or action" autocomplete="off">
+    <ul id="paletteList"></ul>
+    <p>Enter to open. Esc to close.</p>
+  </div>
+</div>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<script src="app.js"></script>
+</body>
+</html>
