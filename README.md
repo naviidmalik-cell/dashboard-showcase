@@ -10,7 +10,7 @@ Zevqanta is a fictional revenue workspace for signal based outbound. The brand, 
 
 ## What this shows
 
-- Quiet chrome with one teal accent on a deep navy stage.
+- Quiet chrome with one Prime Blue accent on a pale blue stage.
 - One hero KPI first, then one chart, then supporting metrics.
 - Table first account ranking by signal strength, ICP fit and contact quality.
 - Believable specific data instead of round placeholder numbers.
@@ -33,10 +33,10 @@ Open `index.html` in a browser. No build step and no dependencies.
 
 ## Design system
 
-- Palette: Deep Navy `#07182E`, Navy `#0D2A4D`, Prime Teal `#14C7BA`, Mist `#CBDCEC`.
+- Palette: Prime Blue `#0181C0`, Arrow Dark `#1E2936`, Deep Blue `#0D4066`, Mist `#D6EAF5`.
 - Type: Noto Sans with system fallback, tabular numerals for metrics and tables.
-- Depth: surface lightness steps with layered navy tinted shadows.
-- Accent rule: teal is a signal, not a flood.
+- Depth: surface lightness steps with layered blue tinted shadows.
+- Accent rule: Prime Blue is a signal, not a flood.
 - Radius by role: cards 14px, controls 9px to 10px, pills only for status and filters.
 
 ## About Prime Prospect B2B

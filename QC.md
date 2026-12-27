@@ -1,6 +1,6 @@
 # QC Report: Zevqanta Concept Dashboard
 
-Date: 26 December 2026.
+Date: 27 December 2026.
 Status: QC pass for GitHub showcase publish, with honest limits below.
 
 ## Checks
@@ -9,8 +9,8 @@ Status: QC pass for GitHub showcase publish, with honest limits below.
 - [x] Name checked by web search on 26 December 2026. No exact Zevqanta company found in search results. Similar names exist, so concept label stays.
 - [x] No real client names, people, revenue or private sample data.
 - [x] Believable specific numbers, no round placeholder metrics.
-- [x] One accent colour, Prime Teal, on deep navy. No rainbow KPI icons.
-- [x] One depth strategy: surface lightness steps plus layered navy tinted shadows.
+- [x] One accent colour, Prime Blue `#0181C0`, on a pale blue stage with Arrow Dark `#1E2936` text. No rainbow KPI icons.
+- [x] One depth strategy: surface lightness steps plus layered blue tinted shadows.
 - [x] Quiet chrome, hero KPI first, one chart, table as the working surface.
 - [x] Tabular numerals in hero KPI, stats and table.
 - [x] Working signal filters, command palette, export toast and review scroll action.
